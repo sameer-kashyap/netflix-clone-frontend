@@ -1,0 +1,231 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url("IN-en-20240415-popsignuptwoweeks-perspective_alpha_website_small.jpg");
+    height: 95vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+}
+.main .box{
+    height: 95vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.6;
+    position: absolute;
+    top: 0;
+
+}
+select {
+    background-color: transparent;
+    color: white;
+    
+    height: 32px;
+width: 125px;
+margin-right: 10px;
+border: 0.5px grey solid;
+border-radius: 5px;
+
+
+}
+option {
+    color: black;
+}
+
+nav img {
+    width: 148px;
+    height: 40px;
+    position: relative;
+    z-index: 1;
+    
+}
+
+nav {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    padding-top: 20px;
+}
+.sign {
+    width:616px ;
+    height: 32px;
+    display: flex;
+    justify-content: end;
+    z-index: 1;
+
+    
+}
+.lang{
+height: 32px;
+width: 125px;
+margin-right: 10px;
+border: 0.5px grey solid;
+border-radius: 5px;
+}
+.log {
+height: 33px;
+width: 74px;
+margin-left: 10px;
+border-radius: 5px;
+}
+.hero{
+    height: 100%;
+
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+padding: 23px;
+}
+.hero p{
+    color: white;
+    z-index: 1;
+}
+.go {
+    background-color: red;
+    color: white;
+    font-size: 1.5rem;
+    margin-left: 10px;
+
+}
+.search {
+    z-index: 1;
+    height: 56px;
+    width: 586px;
+    display: grid;
+    grid-template-columns: 65% 35%;
+}
+.search input {
+    background-color: transparent;
+    border: 1px grey solid;
+
+}
+.text {
+    margin-right: 10px;
+    padding: 24px 16px 16px 16px;
+    font-size:medium;
+    color: white;
+}
+.box1 {
+    border: 3.5px rgb(46, 45, 45) solid;
+}
+.block {
+    height: 590px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.content {
+    height: 339px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.data {
+    color: white;
+    display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+width: 520px;
+height: 235px;
+padding-top: 120px;
+}
+.content img {
+    height: 450px;
+    width: 600px;
+    padding-top: 50px;
+}
+.data p{
+    font-size: 48px;
+    font-weight: bold;
+}
+.ques {
+    height: 100px;
+    width: 1400px;
+background-color: rgb(46, 45, 45);
+color: white;
+padding-left: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+
+font-size: 24px;
+}
+.data1 p{
+    color: white;
+    font-size: 48px;
+    font-weight: bolder;
+
+}
+.content .video2{
+    position: absolute;
+    padding: 120px 24px 50px 540px;
+    height: 300px;
+    width: 430px;
+    z-index: -1;
+}
+.content .video1{
+    position: absolute;
+    padding: 90px 24px 200px 540px;
+    height: 200px;
+    width: 370px;
+    z-index: -1;
+    
+}
+pre {
+    color: white;
+    font-size: 20px;
+}
+.block5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 1000px;
+    gap: 20px;
+}
+.chapter {
+    display: grid;
+    gap: 10px;
+    
+    
+}
+.end {
+    display: grid;
+    gap: 20px;
+}
+.ques p{
+    padding: 24px;
+}
+footer {
+    height: 400px;
+    color: white;
+    display: grid;
+
+
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+a:hover {
+    text-decoration: underline;
+}
+.foot {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.data {
+    text-align: left;
+}
